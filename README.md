@@ -15,10 +15,10 @@ Entry for the [make.fun — Pitch a Game in One Line](https://make.fun/bounty/u-
 
 ## Entry
 
-> SKETCHY: Pose as a witness to your own heist, steering a sketch artist feature by feature until the portrait matches the cop beside you.
+> DEAD LETTER: Rig a widow's Ouija board with a magnet under the table, yanking the pointer off every letter a real ghost tries to spell.
 
-- **Length:** 136 characters / 136 UTF-8 bytes (gate: 1–140 characters, no trailing newline)
-- **SHA-256:** `f3bbbdcc2adf4a85d116c646bcc635e950fba5d37b9629bde91aa3084be81a1c`
+- **Length:** 135 characters / 135 bytes (gate: 1–140 characters, no trailing newline)
+- **SHA-256:** `34d48a6f209fad60977438ce2d56422e79f4ee13390102dafe5e0b8ddc64ee5d`
 
 ## How to Run
 
